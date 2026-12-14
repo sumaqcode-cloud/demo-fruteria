@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:url" content="https://demo-fruteria.sumaqcode-8e8.workers.dev/">
+    <meta property="og:title" content="Frutería El Mandarino | Arequipa">
+    <meta property="og:description" content="Arma tu canasta de frutas y verduras y pide por WhatsApp.">
+    <meta property="og:image" content="https://demo-fruteria.sumaqcode-8e8.workers.dev/assets/og-share.jpg">
+    <meta property="og:image:width" content="640">
+    <meta property="og:image:height" content="400">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Frutería El Mandarino | Frutas, verduras y jugos frescos en Arequipa</title>
+    <meta name="description" content="Frutas y verduras frescas de la chacra y jugos naturales en Arequipa. Arma tu canasta y pide por WhatsApp con delivery.">
+    <meta name="theme-color" content="#ff8a1f">
+    <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="config/site-config.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+    <script src="js/contact.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#inicio" class="brand" aria-label="Frutería El Mandarino, ir al inicio">
+                <span class="brand-ico" data-art="mandarina" aria-hidden="true"></span>
+                <span class="brand-text">El Mandarino<small>frutería de barrio</small></span>
+            </a>
+
+            <nav id="site-nav" class="site-nav" aria-label="Principal">
+                <a href="#canasta">Arma tu canasta</a>
+                <a href="#armadas">Canastas listas</a>
+                <a href="#como">Cómo pedir</a>
+                <a href="#tienda">La tienda</a>
+                <a href="#" data-wa="general" class="btn btn-green nav-cta">WhatsApp</a>
+            </nav>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    <div class="nav-overlay" aria-hidden="true"></div>
+
+    <main id="contenido">
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="blob blob-1" aria-hidden="true"></div>
+            <div class="blob blob-2" aria-hidden="true"></div>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="hand">¡Hola, casero! 👋</p>
+                    <h1>Saborea la <span class="hl">frescura</span> de la chacra.</h1>
+                    <p class="hero-lead">Frutas y verduras que escogemos cada mañana, jugos al momento y delivery a tu casa. Como en el mercado, pero sin cargar bolsas.</p>
+                    <div class="hero-actions">
+                        <a href="#canasta" class="btn btn-orange">Arma tu canasta</a>
+                        <span class="status" data-open-status></span>
+                    </div>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="plate"></div>
+                    <div class="fruit f-sandia" data-art="sandia"></div>
+                    <div class="fruit f-palta" data-art="palta"></div>
+                    <div class="fruit f-mandarina" data-art="mandarina"></div>
+                    <div class="fruit f-fresa" data-art="fresa"></div>
+                    <div class="fruit f-platano" data-art="platano"></div>
+                    <div class="sticker">Recién<br>llegadas<br><b>de la chacra</b></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEMPORADA -->
+        <section class="season" aria-label="De temporada">
+            <div class="container season-inner">
+                <span class="season-label">🌞 Ahora en temporada:</span>
+                <ul class="season-list" data-season></ul>
+            </div>
+        </section>
+
+        <!-- CANASTA -->
+        <section class="section canasta" id="canasta">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="hand">Elige lo que quieras</p>
+                    <h2>Arma tu canasta</h2>
+                    <p class="section-sub">Toca <b>+</b> para agregar. Al final nos envías la lista por WhatsApp y te confirmamos el total.</p>
+                </div>
+
+                <div class="tabs" role="tablist" aria-label="Categorías" data-tabs></div>
+
+                <div class="shop">
+                    <div class="items" data-items></div>
+
+                    <aside class="basket" aria-labelledby="basket-title" data-basket>
+                        <div class="basket-head">
+                            <span class="basket-ico" data-art="canasta" aria-hidden="true"></span>
+                            <h3 id="basket-title">Tu canasta</h3>
+                            <span class="basket-count" data-count>0</span>
+                        </div>
+                        <ul class="basket-list" data-list></ul>
+                        <p class="basket-empty" data-empty>Tu canasta está vacía. ¡Agrega unas mandarinas! 🍊</p>
+                        <div class="basket-progress" data-progress-wrap>
+                            <div class="bar"><span data-progress></span></div>
+                            <small data-progress-text></small>
+                        </div>
+                        <div class="basket-total"><span>Total aprox.</span><strong data-total>S/ 0.00</strong></div>
+                        <button type="button" class="btn btn-green btn-block" data-send disabled>Pedir por WhatsApp</button>
+                        <button type="button" class="link-btn" data-clear hidden>Vaciar canasta</button>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- CANASTAS ARMADAS -->
+        <section class="section armadas" id="armadas">
+            <div class="container">
+                <div class="section-head center reveal">
+                    <p class="hand">¿Sin tiempo para elegir?</p>
+                    <h2>Canastas listas</h2>
+                </div>
+                <div class="baskets" data-baskets></div>
+            </div>
+        </section>
+
+        <!-- CÓMO PEDIR -->
+        <section class="section como" id="como">
+            <div class="container">
+                <div class="section-head center reveal">
+                    <p class="hand">Facilito</p>
+                    <h2>Así de simple</h2>
+                </div>
+                <ol class="steps">
+                    <li class="reveal"><span class="step-n">1</span><h3>Armas tu canasta</h3><p>Eliges frutas, verduras o una canasta lista.</p></li>
+                    <li class="reveal"><span class="step-n">2</span><h3>Nos escribes</h3><p>Te llega la lista a WhatsApp y te confirmamos el total.</p></li>
+                    <li class="reveal"><span class="step-n">3</span><h3>Te la llevamos</h3><p>En menos de 2 horas, escogida con cariño.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- TIENDA -->
+        <section class="section tienda" id="tienda">
+            <div class="container tienda-inner">
+                <div class="tienda-card reveal">
+                    <p class="hand">Pasa a visitarnos</p>
+                    <h2>La tienda</h2>
+                    <p class="tienda-addr">📍 <span data-config="address">Av. Los Jazmines 444</span>, <span data-config="city">Arequipa</span></p>
+                    <ul class="schedule" data-schedule></ul>
+                    <div class="tienda-actions">
+                        <a href="#" data-map-link class="btn btn-orange">Cómo llegar</a>
+                        <a data-tel href="#" class="btn btn-outline">Llamar</a>
+                    </div>
+                </div>
+                <div class="map-frame reveal">
+                    <iframe data-map-embed title="Mapa de Frutería El Mandarino" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="brand">
+                <span class="brand-ico" data-art="mandarina" aria-hidden="true"></span>
+                <span class="brand-text">El Mandarino<small data-config="tagline">Lo mejor de la chacra, directo a tu mesa.</small></span>
+            </div>
+            <div class="footer-links">
+                <a data-tel href="#"><span data-config="phoneDisplay">+51 945 625 991</span></a>
+                <a data-mail href="#"><span data-config="email">pedidos@elmandarino.pe</span></a>
+                <div class="social" data-social></div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span data-year>2026</span> Frutería El Mandarino. Negocio ficticio de demostración.</p>
+            <p>Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20fruter%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p>
+        </div>
+    </footer>
+
+    <a class="wa-float" data-wa="general" href="#" aria-label="Escribir por WhatsApp">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.2-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.4-.9 2.2 0 .9.4 1.8.9 2.5 1.1 1.6 2.5 2.9 4.2 3.7.5.2.9.4 1.4.5.5.2 1 .1 1.4.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1l-.5-.3z"/></svg>
+    </a>
+</body>
+</html>
