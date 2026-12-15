@@ -140,7 +140,7 @@
         itemsBox.innerHTML = products.map(function (p, i) {
             if (currentCat && p.category !== currentCat) return '';
             return '<article class="item reveal' + (qty[i] ? ' in-basket' : '') + '" data-card="' + i + '">' +
-                '<div class="item-media" style="--tint:' + (tints[p.category] || '#fff1dc') + '">' + art(p.icon, p.color) + (p.tag ? '<span class="item-tag">' + esc(p.tag) + '</span>' : '') + '</div>' +
+                '<div class="item-media' + (p.photo ? ' has-photo' : '') + '" style="--tint:' + (tints[p.category] || '#fff1dc') + '">' + (p.photo ? '<img src="' + esc(p.photo) + '" alt="' + esc(p.name) + '" loading="lazy" width="560" height="560">' : art(p.icon, p.color)) + (p.tag ? '<span class="item-tag">' + esc(p.tag) + '</span>' : '') + '</div>' +
                 '<h3>' + esc(p.name) + '</h3>' +
                 '<p class="item-price"><strong>' + SC.money(p.price) + '</strong> <span>x ' + esc(p.unit) + '</span></p>' +
                 '<div class="item-ctrl" data-ctrl="' + i + '">' + stepper(i) + '</div>' +
@@ -154,7 +154,7 @@
             if (!qty[i]) return;
             var sub = qty[i] * p.price;
             total += sub; count += qty[i];
-            rows.push('<li><span class="bl-ico">' + art(p.icon, p.color) + '</span><div><strong>' + esc(p.name) + '</strong><small>' + esc(qtyText(qty[i], p.unit)) + '</small></div><span class="bl-sub">' + SC.money(sub) + '</span></li>');
+            rows.push('<li><span class="bl-ico' + (p.photo ? ' has-photo' : '') + '">' + (p.photo ? '<img src="' + esc(p.photo) + '" alt="" width="40" height="40">' : art(p.icon, p.color)) + '</span><div><strong>' + esc(p.name) + '</strong><small>' + esc(qtyText(qty[i], p.unit)) + '</small></div><span class="bl-sub">' + SC.money(sub) + '</span></li>');
         });
         list.innerHTML = rows.join('');
         empty.hidden = rows.length > 0;
@@ -217,7 +217,7 @@
         bk.innerHTML = (cfg.baskets || []).map(function (b) {
             var msg = (cfg.messages.basket || 'Hola, quiero pedir la ') + b.name + ' (' + SC.money(b.price) + ').';
             return '<article class="bcard reveal" style="--c:' + esc(b.color) + '">' +
-                '<div class="bcard-art">' + (b.icons || []).map(function (n) { return '<span>' + art(n) + '</span>'; }).join('') + '</div>' +
+                (b.photo ? '<div class="bcard-photo"><img src="' + esc(b.photo) + '" alt="' + esc(b.name) + '" loading="lazy" width="800" height="560"></div>' : '<div class="bcard-art">' + (b.icons || []).map(function (n) { return '<span>' + art(n) + '</span>'; }).join('') + '</div>') +
                 '<h3>' + esc(b.name) + '</h3>' +
                 '<p>' + esc(b.items) + '</p>' +
                 '<div class="bcard-foot"><strong>' + SC.money(b.price) + '</strong>' +
