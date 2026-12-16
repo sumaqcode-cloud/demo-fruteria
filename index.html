@@ -14,7 +14,7 @@
     <meta property="og:image:height" content="400">
     <meta name="twitter:card" content="summary_large_image">
     <title>Frutería El Mandarino | Frutas, verduras y jugos frescos en Arequipa</title>
-    <link rel="preload" as="image" href="img/portada.webp">
+    <link rel="preload" as="image" href="img/puesto/platanos.webp">
     <meta name="description" content="Frutas y verduras frescas de la chacra y jugos naturales en Arequipa. Arma tu canasta y pide por WhatsApp con delivery.">
     <meta name="theme-color" content="#ff8a1f">
     <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
@@ -57,23 +57,32 @@
 
         <!-- HERO -->
         <section class="hero" id="inicio">
-            <div class="blob blob-1" aria-hidden="true"></div>
-            <div class="blob blob-2" aria-hidden="true"></div>
-            <div class="container hero-inner">
-                <div class="hero-copy">
-                    <p class="hand">¡Hola, casero! 👋</p>
-                    <h1>Saborea la <span class="hl">frescura</span> de la chacra.</h1>
-                    <p class="hero-lead">Frutas y verduras que escogemos cada mañana, jugos al momento y delivery a tu casa. Como en el mercado, pero sin cargar bolsas.</p>
+            <div class="puesto" aria-label="El puesto hoy">
+                <figure class="caja caja-grande">
+                    <img src="img/puesto/platanos.webp" alt="Puesto de mercado con racimos de plátano, manzanas y verduras" width="1300" height="1179" fetchpriority="high">
+                    <figcaption class="carton"><span>Plátano de seda</span><b>S/ 4.50</b><small>la mano</small></figcaption>
+                </figure>
+                <figure class="caja caja-mandarina">
+                    <img src="img/puesto/mandarinas.webp" alt="Mandarinas apiladas" width="900" height="793">
+                    <figcaption class="carton carton-b"><span>Mandarina</span><b>S/ 5</b><small>el kilo</small></figcaption>
+                </figure>
+                <figure class="caja caja-mango">
+                    <img src="img/puesto/mangos.webp" alt="Mangos y guayabas en el puesto" width="900" height="675">
+                    <figcaption class="carton carton-c"><span>Mango</span><b>S/ 6</b><small>el kilo</small></figcaption>
+                </figure>
+                <figure class="caja caja-fresa">
+                    <img src="img/puesto/fresas.webp" alt="Cajitas de fresas en jabas de madera" width="800" height="1200">
+                    <figcaption class="carton carton-d"><span>Fresa</span><b>S/ 7</b><small>el medio kilo</small></figcaption>
+                </figure>
+            </div>
+            <div class="container hero-band">
+                <h1>Fruta y verdura del día, escogida una por una.</h1>
+                <div class="hero-side">
+                    <p class="hero-lead">Como en el mercado, pero sin cargar bolsas. Armas tu canasta, nos la mandas por WhatsApp y te la llevamos.</p>
                     <div class="hero-actions">
                         <a href="#canasta" class="btn btn-orange">Arma tu canasta</a>
                         <span class="status" data-open-status></span>
                     </div>
-                </div>
-                <div class="hero-art hero-photo" aria-hidden="true">
-                    <div class="hp-main"><img src="img/portada.webp" alt="" width="1000" height="1000" fetchpriority="high"></div>
-                    <div class="hp-bubble hp-b1"><img src="img/productos/mandarina.webp" alt="" width="560" height="560"></div>
-                    <div class="hp-bubble hp-b2"><img src="img/productos/fresa.webp" alt="" width="560" height="560"></div>
-                    <div class="sticker">Recién<br>llegadas<br><b>de la chacra</b></div>
                 </div>
             </div>
         </section>
@@ -81,7 +90,7 @@
         <!-- TEMPORADA -->
         <section class="season" aria-label="De temporada">
             <div class="container season-inner">
-                <span class="season-label">🌞 Ahora en temporada:</span>
+                <span class="season-label">Ahora en temporada:</span>
                 <ul class="season-list" data-season></ul>
             </div>
         </section>
@@ -107,7 +116,7 @@
                             <span class="basket-count" data-count>0</span>
                         </div>
                         <ul class="basket-list" data-list></ul>
-                        <p class="basket-empty" data-empty>Tu canasta está vacía. ¡Agrega unas mandarinas! 🍊</p>
+                        <p class="basket-empty" data-empty>Tu canasta está vacía. ¡Agrega unas mandarinas!</p>
                         <div class="basket-progress" data-progress-wrap>
                             <div class="bar"><span data-progress></span></div>
                             <small data-progress-text></small>
@@ -152,7 +161,7 @@
                 <div class="tienda-card reveal">
                     <p class="hand">Pasa a visitarnos</p>
                     <h2>La tienda</h2>
-                    <p class="tienda-addr">📍 <span data-config="address">Av. Los Jazmines 444</span>, <span data-config="city">Arequipa</span></p>
+                    <p class="tienda-addr"><span data-config="address">Av. Los Jazmines 444</span>, <span data-config="city">Arequipa</span></p>
                     <ul class="schedule" data-schedule></ul>
                     <div class="tienda-actions">
                         <a href="#" data-map-link class="btn btn-orange">Cómo llegar</a>
@@ -180,7 +189,7 @@
         </div>
         <div class="container footer-bottom">
             <p>© <span data-year>2026</span> Frutería El Mandarino. Negocio ficticio de demostración.</p>
-            <p>Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20fruter%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p>
+            <p>Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20fruter%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a> · <a href="creditos.html">Créditos fotográficos</a></p>
         </div>
     </footer>
 
